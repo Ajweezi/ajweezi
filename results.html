@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الاستعلام عن نتائج الطلاب برقم الجلوس">
+  <title>الاستعلام عن النتيجة | بوابة النتائج الإلكترونية</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ن</span>
+        <span><strong id="siteName">بوابة النتائج الإلكترونية</strong><small id="siteSubName">نتائج الطلاب والأخبار الجامعية</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a class="active" href="results.html">الاستعلام عن النتيجة</a>
+        <a href="news.html">الأخبار والإعلانات</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">بوابة الطالب</p>
+        <h1>الاستعلام عن النتيجة</h1>
+        <p>اكتب رقم الجلوس، ثم اضغط على زر البحث لعرض النتيجة.</p>
+      </div>
+    </section>
+
+    <section class="section result-section">
+      <div class="container narrow">
+        <div class="search-card">
+          <div class="search-icon">⌕</div>
+          <h2>ابحث برقم الجلوس</h2>
+          <p>مثال تجريبي: 19683 أو 20698 أو 21199</p>
+          <form id="resultSearchForm" novalidate>
+            <label for="seatNumber">رقم الجلوس</label>
+            <div class="search-row">
+              <input id="seatNumber" name="seatNumber" inputmode="numeric" autocomplete="off" placeholder="أدخل رقم الجلوس هنا" required>
+              <button class="btn btn-primary" type="submit">بحث عن النتيجة</button>
+            </div>
+            <p class="form-hint">يمكنك كتابة الرقم بالأرقام العربية أو الإنجليزية.</p>
+          </form>
+          <div id="searchMessage" class="message-box hidden" role="status"></div>
+        </div>
+
+        <div id="resultBox" class="result-box hidden" aria-live="polite"></div>
+
+        <div class="info-note">
+          <strong>ملاحظة:</strong> النتائج المعروضة في هذه النسخة بيانات تجريبية. عدّل الملف <code>assets/data.js</code> لإضافة نتائج الطلاب الحقيقية.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3 id="footerSiteName">بوابة النتائج الإلكترونية</h3><p>منصة إلكترونية لخدمة الطلاب وتيسير الوصول إلى النتائج والأخبار.</p></div>
+      <div><h4>روابط سريعة</h4><a href="results.html">الاستعلام عن النتيجة</a><a href="news.html">الأخبار والإعلانات</a><a href="contact.html">تواصل معنا</a></div>
+      <div><h4>الدعم</h4><a id="footerEmail" href="mailto:results@example.edu.ly">results@example.edu.ly</a><span id="footerPhone">+218 00 000 0000</span></div>
+    </div>
+    <div class="footer-bottom">© <span id="currentYear"></span> <span id="copyrightName">بوابة النتائج الإلكترونية</span> — جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="التواصل مع إدارة بوابة النتائج">
+  <title>تواصل معنا | بوابة النتائج الإلكترونية</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">ن</span>
+        <span><strong id="siteName">بوابة النتائج الإلكترونية</strong><small id="siteSubName">نتائج الطلاب والأخبار الجامعية</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">الرئيسية</a>
+        <a href="results.html">الاستعلام عن النتيجة</a>
+        <a href="news.html">الأخبار والإعلانات</a>
+        <a class="active" href="contact.html">تواصل معنا</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <p class="eyebrow">نحن هنا للمساعدة</p>
+        <h1>تواصل معنا</h1>
+        <p>أرسل استفسارك أو ملاحظتك، وسيتولى القسم المختص متابعتها.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <aside class="contact-info">
+          <p class="eyebrow">بيانات التواصل</p>
+          <h2>نرحب باستفساراتكم</h2>
+          <p>للاستفسارات المتعلقة بالنتائج أو تصحيح البيانات، يرجى التواصل عبر القنوات التالية.</p>
+          <div class="contact-item">
+            <span>✉</span>
+            <div><strong>البريد الإلكتروني</strong><a id="contactEmail" href="mailto:results@example.edu.ly">results@example.edu.ly</a></div>
+          </div>
+          <div class="contact-item">
+            <span>☎</span>
+            <div><strong>الهاتف</strong><a id="contactPhone" href="tel:+218000000000">+218 00 000 0000</a></div>
+          </div>
+          <div class="contact-item">
+            <span>⌖</span>
+            <div><strong>العنوان</strong><span id="contactAddress">مقر المؤسسة التعليمية</span></div>
+          </div>
+        </aside>
+
+        <div class="contact-form-card">
+          <h2>نموذج إرسال رسالة</h2>
+          <p>ستُفتح رسالة بريد إلكتروني جاهزة للإرسال بعد تعبئة النموذج.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div>
+                <label for="name">الاسم الكامل</label>
+                <input id="name" name="name" placeholder="اكتب اسمك" required>
+              </div>
+              <div>
+                <label for="email">البريد الإلكتروني</label>
+                <input id="email" name="email" type="email" placeholder="name@example.com" required>
+              </div>
+            </div>
+            <label for="subject">موضوع الرسالة</label>
+            <input id="subject" name="subject" placeholder="مثال: مشكلة في ظهور النتيجة" required>
+            <label for="message">نص الرسالة</label>
+            <textarea id="message" name="message" rows="7" placeholder="اكتب تفاصيل استفسارك هنا..." required></textarea>
+            <button class="btn btn-primary" type="submit">إرسال الرسالة</button>
+            <div id="contactMessage" class="message-box hidden" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h3 id="footerSiteName">بوابة النتائج الإلكترونية</h3><p>منصة إلكترونية لخدمة الطلاب وتيسير الوصول إلى النتائج والأخبار.</p></div>
+      <div><h4>روابط سريعة</h4><a href="results.html">الاستعلام عن النتيجة</a><a href="news.html">الأخبار والإعلانات</a><a href="contact.html">تواصل معنا</a></div>
+      <div><h4>الدعم</h4><a id="footerEmail" href="mailto:results@example.edu.ly">results@example.edu.ly</a><span id="footerPhone">+218 00 000 0000</span></div>
+    </div>
+    <div class="footer-bottom">© <span id="currentYear"></span> <span id="copyrightName">بوابة النتائج الإلكترونية</span> — جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
